@@ -1,0 +1,249 @@
+﻿data_auditoria,sku,rua_predio_posicao,saldo_sistemico,contagem_fisica,divergencia,divergencia_abs,custo_unitario,valor_divergencia,curva_abc,tolerancia_pct,tolerancia_qtd,status_tolerancia,tipo_contagem,status_npi,hipotese_causa
+2026-08-20,SKU-0010,F-04-05-B,82,73.0,-9.0,9.0,851.45,-7663.05,A,0.0,0,Fora_Tolerancia,Geral,Bloqueado,Transferencia
+2026-07-21,SKU-0034,B-15-05-B,153,174.0,21.0,21.0,201.83,4238.43,B,0.02,3,Fora_Tolerancia,Rotativo ABC,Normal,Recebimento
+2026-08-31,SKU-0030,D-01-01-B,76,77.0,1.0,1.0,102.61,102.61,B,0.02,1,OK,Cíclico,Normal,Expedicao
+2026-07-15,SKU-0006,F-18-02-B,85,85.0,0.0,0.0,479.76,0.0,A,0.0,0,OK,Rotativo ABC,Obsoleto,
+2026-08-13,SKU-0015,C-03-04-A,119,131.0,12.0,12.0,1092.73,13112.76,A,0.0,0,Fora_Tolerancia,Amostragem,Obsoleto,Bipagem
+2026-10-12,SKU-0056,E-16-04-A,722,722.0,0.0,0.0,14.74,0.0,C,0.05,36,OK,Rotativo ABC,Normal,
+2026-08-23,SKU-0023,A-02-05-B,298,310.0,12.0,12.0,79.28,951.36,B,0.02,5,Fora_Tolerancia,Cíclico,Normal,Transferencia
+2026-08-10,SKU-0025,C-10-02-A,138,134.0,-4.0,4.0,60.96,-243.84,B,0.02,2,Fora_Tolerancia,Amostragem,Normal,Sem_Registro
+2026-09-13,SKU-0063,A-03-04-A,50,47.0,-3.0,3.0,28.55,-85.65,C,0.05,2,Fora_Tolerancia,Amostragem,Normal,Recebimento
+2026-07-11,SKU-0016,C-15-04-A,50,43.0,-7.0,7.0,990.88,-6936.16,A,0.0,0,Fora_Tolerancia,Amostragem,Normal,Bipagem
+2026-09-20,SKU-0016,D-02-02-B,17,16.0,-1.0,1.0,990.88,-990.88,A,0.0,0,Fora_Tolerancia,Cíclico,Normal,Transferencia
+2026-12-25,SKU-0022,A-20-02-A,58,58.0,0.0,0.0,61.75,0.0,B,0.02,1,OK,Amostragem,Bloqueado,
+2026-12-06,SKU-0047,A-08-01-B,406,406.0,0.0,0.0,48.71,0.0,C,0.05,20,OK,Geral,Normal,
+2026-12-07,SKU-0007,C-11-03-B,56,57.0,1.0,1.0,338.45,338.45,A,0.0,0,Fora_Tolerancia,Geral,Normal,Expedicao
+2026-08-23,SKU-0026,D-09-04-B,31,31.0,0.0,0.0,90.55,0.0,B,0.02,0,OK,Geral,Normal,
+2026-07-30,SKU-0033,B-03-01-A,239,239.0,0.0,0.0,121.82,0.0,B,0.02,4,OK,Amostragem,Bloqueado,
+2026-10-21,SKU-0012,A-07-03-A,129,129.0,0.0,0.0,581.75,0.0,A,0.0,0,OK,Geral,Normal,
+2026-11-08,SKU-0007,C-03-02-A,122,122.0,0.0,0.0,338.45,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-08-21,SKU-0012,B-13-02-B,23,27.0,4.0,4.0,581.75,2327.0,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Recebimento
+2026-12-08,SKU-0003,B-16-04-B,146,156.0,10.0,10.0,1026.36,10263.6,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Bipagem
+2026-12-22,SKU-0034,E-01-03-B,55,56.0,1.0,1.0,201.83,201.83,B,0.02,1,OK,Rotativo ABC,Normal,Enderecamento
+2026-09-26,SKU-0059,E-08-02-B,278,278.0,0.0,0.0,55.31,0.0,C,0.05,13,OK,Geral,Normal,
+2026-11-28,SKU-0003,,111,76.0,-35.0,35.0,1026.36,-35922.6,A,0.0,0,Fora_Tolerancia,Geral,Normal,Enderecamento
+2026-10-14,SKU-0052,D-18-04-A,523,,,,44.73,,C,0.05,26,Pendente_Revisao,Geral,Avaria,Expedicao
+2026-11-24,SKU-0006,F-09-05-A,141,141.0,0.0,0.0,479.76,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-09-28,SKU-0053,B-16-05-B,125,145.0,20.0,20.0,20.44,408.8,C,0.05,6,Fora_Tolerancia,Rotativo ABC,Normal,Recebimento
+2026-11-07,SKU-0003,A-13-04-A,22,23.0,1.0,1.0,1026.36,1026.36,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Obsoleto,Recebimento
+2026-09-26,SKU-0002,C-12-05-B,44,48.0,4.0,4.0,876.98,3507.92,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Expedicao
+2026-12-17,SKU-0050,F-06-04-A,607,599.0,-8.0,8.0,32.08,-256.64,C,0.05,30,OK,Geral,Normal,Expedicao
+2026-11-16,SKU-0007,C-02-03-A,58,56.0,-2.0,2.0,338.45,-676.9,A,0.0,0,Fora_Tolerancia,Cíclico,Avaria,Recebimento
+2026-10-05,SKU-0045,C-05-01-A,335,335.0,0.0,0.0,54.05,0.0,C,0.05,16,OK,Geral,Normal,
+2026-12-09,SKU-0004,E-09-01-A,77,79.0,2.0,2.0,777.44,1554.88,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Bloqueado,Bipagem
+2026-10-12,SKU-0009,D-10-05-A,28,28.0,0.0,0.0,1105.4,0.0,A,0.0,0,OK,Geral,Normal,
+2026-08-27,SKU-0062,B-09-02-A,177,171.0,-6.0,6.0,56.05,-336.3,C,0.05,8,OK,Geral,Normal,Enderecamento
+2026-12-12,SKU-0005,E-18-04-B,47,47.0,0.0,0.0,753.17,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-07-02,SKU-0076,F-09-01-A,492,492.0,0.0,0.0,10.34,0.0,C,0.05,24,OK,Cíclico,Normal,
+2026-12-26,SKU-0027,A-18-02-A,74,71.0,-3.0,3.0,164.25,-492.75,B,0.02,1,Fora_Tolerancia,Cíclico,Normal,Recebimento
+2026-11-03,SKU-0006,A-09-04-A,119,158.0,39.0,39.0,479.76,18710.64,A,0.0,0,Fora_Tolerancia,Geral,Devolucao,Transferencia
+2026-12-19,SKU-0034,A-04-04-B,197,202.0,5.0,5.0,201.83,1009.15,B,0.02,3,Fora_Tolerancia,Rotativo ABC,Obsoleto,Bipagem
+2026-09-27,SKU-0050,B-18-02-B,88,88.0,0.0,0.0,32.08,0.0,C,0.05,4,OK,Geral,Normal,
+2026-11-29,SKU-0063,B-15-05-B,368,368.0,0.0,0.0,28.55,0.0,C,0.05,18,OK,Geral,Normal,
+2026-12-09,SKU-0004,E-09-01-A,77,79.0,2.0,2.0,777.44,1554.88,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Bloqueado,Bipagem
+2026-12-11,SKU-0015,B-14-02-B,89,105.0,16.0,16.0,1092.73,17483.68,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Avaria,Enderecamento
+2026-07-12,SKU-0050,F-19-03-B,645,645.0,0.0,0.0,32.08,0.0,C,0.05,32,OK,Cíclico,Normal,
+2026-11-27,SKU-0032,D-09-04-B,283,283.0,0.0,0.0,105.07,0.0,B,0.02,5,OK,Amostragem,Devolucao,
+2026-10-09,SKU-0023,E-19-03-B,109,107.0,-2.0,2.0,79.28,-158.56,B,0.02,2,OK,Geral,Normal,Enderecamento
+2026-07-04,SKU-0016,B-10-02-A,38,37.0,-1.0,1.0,990.88,-990.88,A,0.0,0,Fora_Tolerancia,Geral,Normal,Sem_Registro
+2026-12-27,SKU-0071,A-08-04-B,596,698.0,102.0,102.0,14.32,1460.64,C,0.05,29,Fora_Tolerancia,Rotativo ABC,Devolucao,Recebimento
+2026-08-20,SKU-0010,B-12-02-A,68,68.0,0.0,0.0,851.45,0.0,A,0.0,0,OK,Amostragem,Devolucao,
+2026-12-12,SKU-0005,E-18-04-B,47,47.0,0.0,0.0,753.17,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-10-16,SKU-0030,C-13-03-B,171,171.0,0.0,0.0,,,B,0.02,3,OK,Geral,Normal,
+2026-10-06,SKU-0058,F-15-01-A,776,1127.0,351.0,351.0,57.46,20168.46,C,0.05,38,Fora_Tolerancia,Geral,Normal,Enderecamento
+2026-08-04,SKU-0015,B-14-04-A,61,59.0,-2.0,2.0,1092.73,-2185.46,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Devolucao,Sem_Registro
+2026-09-25,SKU-0027,F-05-04-A,183,180.0,-3.0,3.0,164.25,-492.75,B,0.02,3,OK,Rotativo ABC,Normal,Enderecamento
+2026-11-01,SKU-0072,B-10-05-B,703,703.0,0.0,0.0,35.62,0.0,C,0.05,35,OK,Cíclico,Normal,
+2026-10-19,SKU-0014,D-20-05-A,112,108.0,-4.0,4.0,1102.25,-4409.0,A,0.0,0,Fora_Tolerancia,Geral,Normal,Enderecamento
+2026-07-28,SKU-0027,D-08-03-B,152,150.0,-2.0,2.0,164.25,-328.5,B,0.02,3,OK,Geral,Normal,Enderecamento
+2026-07-02,SKU-0031,C-06-03-A,289,305.0,16.0,16.0,195.31,3124.96,B,0.02,5,Fora_Tolerancia,Geral,Normal,Bipagem
+2026-09-19,SKU-0012,F-08-01-B,46,46.0,0.0,0.0,581.75,0.0,A,0.0,0,OK,Amostragem,Normal,
+2026-07-28,SKU-0036,C-07-04-B,192,181.0,-11.0,11.0,221.34,-2434.74,B,0.02,3,Fora_Tolerancia,Geral,Bloqueado,Recebimento
+2026-08-17,SKU-0011,E-03-04-B,126,128.0,2.0,2.0,572.08,1144.16,A,0.0,0,Fora_Tolerancia,Rotativo ABC,,Sem_Registro
+2026-12-01,SKU-0004,C-10-02-B,141,130.0,-11.0,11.0,777.44,-8551.84,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Bloqueado,Enderecamento
+2026-08-02,SKU-0021,F-08-03-A,197,197.0,0.0,0.0,175.22,0.0,B,0.02,3,OK,Rotativo ABC,Normal,
+2026-11-24,SKU-0014,D-15-03-A,110,,,,1102.25,,A,0.0,0,Pendente_Revisao,Cíclico,Avaria,
+2026-07-27,SKU-0042,B-05-01-A,423,423.0,0.0,0.0,18.42,0.0,C,0.05,21,OK,Rotativo ABC,Bloqueado,
+2026-08-23,SKU-0034,E-18-01-B,118,128.0,10.0,10.0,201.83,2018.3,B,0.02,2,Fora_Tolerancia,Rotativo ABC,Normal,Transferencia
+2026-08-22,SKU-0079,E-02-02-A,715,715.0,0.0,0.0,12.7,0.0,C,0.05,35,OK,Geral,Bloqueado,
+2026-11-14,SKU-0067,B-16-05-A,329,320.0,-9.0,9.0,21.19,-190.71,C,0.05,16,OK,Geral,Normal,Bipagem
+2026-08-06,SKU-0055,C-14-01-B,353,206.0,-147.0,147.0,40.49,-5952.03,C,0.05,17,Fora_Tolerancia,Cíclico,Normal,Recebimento
+2026-11-07,SKU-0007,F-18-02-B,106,106.0,0.0,0.0,338.45,0.0,A,0.0,0,OK,Rotativo ABC,Bloqueado,
+2026-07-12,SKU-0035,A-04-03-A,195,195.0,0.0,0.0,183.42,0.0,B,0.02,3,OK,Cíclico,Normal,
+2026-08-31,SKU-0012,A-14-01-A,126,126.0,0.0,0.0,581.75,0.0,A,0.0,0,OK,Cíclico,Normal,
+2026-07-14,SKU-0071,E-03-02-B,569,688.0,119.0,119.0,14.32,1704.08,C,0.05,28,Fora_Tolerancia,Cíclico,Avaria,Enderecamento
+2026-11-20,SKU-0014,C-11-03-A,19,21.0,2.0,2.0,1102.25,2204.5,A,0.0,0,Fora_Tolerancia,Cíclico,Normal,Recebimento
+2026-08-28,SKU-0029,A-02-01-A,153,149.0,-4.0,4.0,183.87,-735.48,B,0.02,3,Fora_Tolerancia,Cíclico,Normal,Transferencia
+2026-11-19,SKU-0002,C-17-05-B,78,83.0,5.0,5.0,876.98,4384.9,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Bloqueado,Enderecamento
+2026-10-07,SKU-0047,E-11-01-B,456,456.0,0.0,0.0,48.71,0.0,C,0.05,22,OK,Rotativo ABC,Devolucao,
+2026-08-10,SKU-0006,F-18-03-A,64,65.0,1.0,1.0,479.76,479.76,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Bloqueado,Transferencia
+2026-09-10,SKU-0044,E-07-05-B,118,,,,26.62,,C,0.05,5,Pendente_Revisao,Amostragem,Obsoleto,
+2026-07-08,SKU-0041,D-14-04-A,406,406.0,0.0,0.0,19.58,0.0,C,0.05,20,OK,Geral,Devolucao,
+2026-07-13,SKU-0039,D-02-02-B,285,293.0,8.0,8.0,77.8,622.4,B,0.02,5,Fora_Tolerancia,Geral,Normal,Recebimento
+2026-08-21,SKU-0056,F-04-02-B,651,651.0,0.0,0.0,14.74,0.0,C,0.05,32,OK,Rotativo ABC,Normal,
+2026-11-11,SKU-0012,A-14-02-B,138,138.0,0.0,0.0,581.75,0.0,A,0.0,0,OK,Cíclico,Normal,
+2026-11-11,SKU-0014,A-06-04-A,105,105.0,0.0,0.0,1102.25,0.0,A,0.0,0,OK,Cíclico,Devolucao,
+2026-11-14,SKU-0017,D-12-04-A,242,343.0,101.0,101.0,181.98,18379.98,B,0.02,4,Fora_Tolerancia,Rotativo ABC,,Enderecamento
+2026-10-04,SKU-0001,D-09-02-B,94,49.0,-45.0,45.0,495.04,-22276.8,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Recebimento
+2026-10-24,SKU-0071,A-08-03-B,550,612.0,62.0,62.0,14.32,887.84,C,0.05,27,Fora_Tolerancia,Cíclico,Normal,Bipagem
+2026-09-24,SKU-0004,D-14-05-A,72,71.0,-1.0,1.0,777.44,-777.44,A,0.0,0,Fora_Tolerancia,Cíclico,Normal,Expedicao
+2026-07-15,SKU-0073,D-13-05-B,561,539.0,-22.0,22.0,56.48,-1242.56,C,0.05,28,OK,Amostragem,Bloqueado,Enderecamento
+2026-10-08,SKU-0016,D-03-05-B,123,151.0,28.0,28.0,,,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-08-24,SKU-0006,D-06-04-A,110,110.0,0.0,0.0,479.76,0.0,A,0.0,0,OK,Geral,Devolucao,
+2026-08-18,SKU-0080,C-08-02-B,637,637.0,0.0,0.0,33.5,0.0,C,0.05,31,OK,Geral,Normal,
+2026-12-14,SKU-0005,A-16-01-A,54,54.0,0.0,0.0,753.17,0.0,A,0.0,0,OK,Geral,Normal,
+2026-10-11,SKU-0004,F-12-01-B,73,71.0,-2.0,2.0,777.44,-1554.88,A,0.0,0,Fora_Tolerancia,Cíclico,Normal,Transferencia
+2026-11-07,SKU-0018,A-11-04-B,216,,,,75.99,,B,0.02,4,Pendente_Revisao,Rotativo ABC,Normal,
+2026-11-06,SKU-0007,A-03-02-A,37,37.0,0.0,0.0,338.45,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-07-03,SKU-0067,E-02-03-B,177,171.0,-6.0,6.0,21.19,-127.14,C,0.05,8,OK,Rotativo ABC,Normal,Recebimento
+2026-08-08,SKU-0064,D-17-01-B,669,568.0,-101.0,101.0,58.16,-5874.16,C,0.05,33,Fora_Tolerancia,Cíclico,Devolucao,Sem_Registro
+2026-11-07,SKU-0017,A-11-01-A,217,209.0,-8.0,8.0,181.98,-1455.84,B,0.02,4,Fora_Tolerancia,Amostragem,Devolucao,Expedicao
+2026-09-01,SKU-0002,D-05-01-B,142,131.0,-11.0,11.0,876.98,-9646.78,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Transferencia
+2026-07-29,SKU-0066,F-05-02-A,61,61.0,0.0,0.0,51.91,0.0,C,0.05,3,OK,Amostragem,Normal,
+2026-11-06,SKU-0003,A-19-03-B,139,142.0,3.0,3.0,1026.36,3079.08,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Avaria,Recebimento
+2026-07-15,SKU-0021,C-07-03-A,185,191.0,6.0,6.0,175.22,1051.32,B,0.02,3,Fora_Tolerancia,Rotativo ABC,Normal,Expedicao
+2026-09-11,SKU-0015,A-08-05-A,112,112.0,0.0,0.0,1092.73,0.0,A,0.0,0,OK,Geral,Normal,
+2026-08-17,SKU-0070,D-20-05-A,704,611.0,-93.0,93.0,22.43,-2085.99,C,0.05,35,Fora_Tolerancia,Cíclico,Normal,Expedicao
+2026-08-14,SKU-0019,B-20-05-A,215,208.0,-7.0,7.0,90.71,-634.97,B,0.02,4,Fora_Tolerancia,Amostragem,Normal,Sem_Registro
+2026-09-20,SKU-0024,D-11-01-A,252,252.0,0.0,0.0,186.06,0.0,B,0.02,5,OK,Rotativo ABC,Normal,
+2026-10-29,SKU-0012,F-07-01-A,38,37.0,-1.0,1.0,581.75,-581.75,A,0.0,0,Fora_Tolerancia,Cíclico,Normal,Expedicao
+2026-07-22,SKU-0056,F-18-05-B,543,543.0,0.0,0.0,14.74,0.0,C,0.05,27,OK,Amostragem,Normal,
+2026-08-11,SKU-0025,A-05-04-B,298,298.0,0.0,0.0,60.96,0.0,B,0.02,5,OK,Cíclico,Normal,
+2026-11-06,SKU-0010,C-06-05-A,68,68.0,0.0,0.0,851.45,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-11-07,SKU-0013,F-18-03-B,129,148.0,19.0,19.0,939.66,17853.54,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Bloqueado,Enderecamento
+2026-12-18,SKU-0005,B-05-02-B,140,138.0,-2.0,2.0,753.17,-1506.34,A,0.0,0,Fora_Tolerancia,Amostragem,Avaria,Recebimento
+2026-10-11,SKU-0039,F-04-01-B,172,170.0,-2.0,2.0,77.8,-155.6,B,0.02,3,OK,Rotativo ABC,Normal,Expedicao
+2026-10-01,SKU-0069,F-18-01-B,460,377.0,-83.0,83.0,51.8,-4299.4,C,0.05,23,Fora_Tolerancia,Cíclico,Normal,Recebimento
+2026-08-09,SKU-0078,C-13-02-B,95,92.0,-3.0,3.0,59.44,-178.32,C,0.05,4,OK,Geral,Normal,Enderecamento
+2026-08-29,SKU-0026,D-12-04-B,264,264.0,0.0,0.0,90.55,0.0,B,0.02,5,OK,Rotativo ABC,Normal,
+2026-12-10,SKU-0005,A-06-03-B,59,59.0,0.0,0.0,753.17,0.0,A,0.0,0,OK,Amostragem,Normal,
+2026-10-11,SKU-0011,A-08-03-A,20,16.0,-4.0,4.0,572.08,-2288.32,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Expedicao
+2026-09-04,SKU-0031,D-01-04-B,84,83.0,-1.0,1.0,195.31,-195.31,B,0.02,1,OK,Rotativo ABC,Avaria,Expedicao
+2026-10-26,SKU-0011,B-16-02-B,72,69.0,-3.0,3.0,572.08,-1716.24,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-09-09,SKU-0067,C-02-01-B,686,401.0,-285.0,285.0,21.19,-6039.15,C,0.05,34,Fora_Tolerancia,Geral,Normal,Recebimento
+2026-12-04,SKU-0007,B-09-01-A,46,45.0,-1.0,1.0,338.45,-338.45,A,0.0,0,Fora_Tolerancia,Amostragem,Obsoleto,Expedicao
+2026-08-20,SKU-0016,D-19-03-B,26,22.0,-4.0,4.0,990.88,-3963.52,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-07-27,SKU-0008,C-19-04-B,135,184.0,49.0,49.0,1102.35,54015.15,A,0.0,0,Fora_Tolerancia,Cíclico,Bloqueado,Sem_Registro
+2026-11-13,SKU-0008,E-14-05-A,68,68.0,0.0,0.0,1102.35,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-09-02,SKU-0074,F-09-05-A,379,379.0,0.0,0.0,43.27,0.0,C,0.05,18,OK,Cíclico,Normal,
+2026-12-07,SKU-0052,D-19-01-B,205,179.0,-26.0,26.0,44.73,-1162.98,C,0.05,10,Fora_Tolerancia,Geral,Normal,Enderecamento
+2026-08-19,SKU-0032,D-08-01-B,207,209.0,2.0,2.0,105.07,210.14,B,0.02,4,OK,Geral,Devolucao,Transferencia
+2026-09-08,SKU-0008,D-04-04-B,50,52.0,2.0,2.0,1102.35,2204.7,A,0.0,0,Fora_Tolerancia,Geral,Devolucao,Recebimento
+2026-11-09,SKU-0013,E-16-02-B,95,83.0,-12.0,12.0,939.66,-11275.92,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-10-25,SKU-0002,A-15-05-A,117,111.0,-6.0,6.0,876.98,-5261.88,A,0.0,0,Fora_Tolerancia,Amostragem,Normal,Expedicao
+2026-11-06,SKU-0007,A-03-02-A,37,37.0,0.0,0.0,338.45,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-09-27,SKU-0080,F-19-04-B,776,749.0,-27.0,27.0,33.5,-904.5,C,0.05,38,OK,Cíclico,Avaria,Enderecamento
+2026-12-15,SKU-0026,E-02-04-A,56,48.0,-8.0,8.0,90.55,-724.4,B,0.02,1,Fora_Tolerancia,Rotativo ABC,Avaria,Recebimento
+2026-10-15,SKU-0074,B-17-05-A,676,676.0,0.0,0.0,43.27,0.0,C,0.05,33,OK,Cíclico,Normal,
+2026-07-01,SKU-0022,D-15-04-A,29,30.0,1.0,1.0,61.75,61.75,B,0.02,0,Fora_Tolerancia,Geral,Normal,Transferencia
+2026-12-22,SKU-0060,E-09-05-A,597,712.0,115.0,115.0,25.36,2916.4,C,0.05,29,Fora_Tolerancia,Cíclico,Normal,Enderecamento
+2026-08-05,SKU-0032,D-14-03-B,39,38.0,-1.0,1.0,105.07,-105.07,B,0.02,0,Fora_Tolerancia,Rotativo ABC,Normal,Recebimento
+2026-08-28,SKU-0056,C-01-04-B,591,654.0,63.0,63.0,14.74,928.62,C,0.05,29,Fora_Tolerancia,Amostragem,Normal,Expedicao
+2026-11-28,SKU-0009,D-03-03-A,143,146.0,3.0,3.0,1105.4,3316.2,A,0.0,0,Fora_Tolerancia,Geral,Normal,Sem_Registro
+2026-10-12,SKU-0016,E-04-01-A,91,56.0,-35.0,35.0,990.88,-34680.8,A,0.0,0,Fora_Tolerancia,Cíclico,Avaria,Enderecamento
+2026-08-21,SKU-0016,E-15-02-B,41,42.0,1.0,1.0,990.88,990.88,A,0.0,0,Fora_Tolerancia,Geral,Avaria,Expedicao
+2026-07-15,SKU-0025,D-14-05-A,92,92.0,0.0,0.0,60.96,0.0,B,0.02,1,OK,Rotativo ABC,Normal,
+2026-11-24,SKU-0009,C-06-05-B,70,70.0,0.0,0.0,1105.4,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-07-24,SKU-0017,B-01-04-B,161,225.0,64.0,64.0,181.98,11646.72,B,0.02,3,Fora_Tolerancia,Amostragem,Normal,Recebimento
+2026-11-23,SKU-0062,A-02-05-B,588,588.0,0.0,0.0,56.05,0.0,C,0.05,29,OK,Amostragem,Obsoleto,
+2026-10-21,SKU-0005,B-07-04-B,14,12.0,-2.0,2.0,753.17,-1506.34,A,0.0,0,Fora_Tolerancia,Amostragem,Avaria,Recebimento
+2026-07-02,SKU-0068,D-16-02-B,461,461.0,0.0,0.0,26.18,0.0,C,0.05,23,OK,Cíclico,Devolucao,
+2026-11-09,SKU-0026,C-17-05-B,127,173.0,46.0,46.0,90.55,4165.3,B,0.02,2,Fora_Tolerancia,Geral,Normal,Transferencia
+2026-09-13,SKU-0010,B-07-01-A,82,82.0,0.0,0.0,851.45,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-07-21,SKU-0034,,234,234.0,0.0,0.0,201.83,0.0,B,0.02,4,OK,Cíclico,Bloqueado,
+2026-07-05,SKU-0047,E-16-02-A,661,661.0,0.0,0.0,48.71,0.0,C,0.05,33,OK,Rotativo ABC,Normal,
+2026-07-28,SKU-0015,B-02-03-B,67,69.0,2.0,2.0,1092.73,2185.46,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Bloqueado,Bipagem
+2026-07-21,SKU-0011,A-07-05-B,128,128.0,0.0,0.0,572.08,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-08-08,SKU-0008,E-17-03-B,16,15.0,-1.0,1.0,1102.35,-1102.35,A,0.0,0,Fora_Tolerancia,Geral,Normal,Bipagem
+2026-10-21,SKU-0029,E-08-04-B,279,288.0,9.0,9.0,183.87,1654.83,B,0.02,5,Fora_Tolerancia,Geral,Devolucao,Recebimento
+2026-07-24,SKU-0010,B-12-01-A,50,48.0,-2.0,2.0,851.45,-1702.9,A,0.0,0,Fora_Tolerancia,Cíclico,Devolucao,Bipagem
+2026-11-12,SKU-0038,E-11-04-A,285,257.0,-28.0,28.0,167.97,-4703.16,B,0.02,5,Fora_Tolerancia,Rotativo ABC,Obsoleto,Recebimento
+2026-08-07,SKU-0022,B-08-02-A,162,162.0,0.0,0.0,61.75,0.0,B,0.02,3,OK,Geral,Normal,
+2026-07-14,SKU-0061,A-08-02-A,426,426.0,0.0,0.0,5.85,0.0,C,0.05,21,OK,Cíclico,Normal,
+2026-11-13,SKU-0008,C-19-05-A,54,59.0,5.0,5.0,1102.35,5511.75,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Recebimento
+2026-07-21,SKU-0034,B-15-05-B,153,174.0,21.0,21.0,201.83,4238.43,B,0.02,3,Fora_Tolerancia,Rotativo ABC,Normal,Recebimento
+2026-09-30,SKU-0007,E-07-04-B,11,10.0,-1.0,1.0,338.45,-338.45,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Sem_Registro
+2026-07-18,SKU-0038,B-16-05-A,202,232.0,30.0,30.0,167.97,5039.1,B,0.02,4,Fora_Tolerancia,Rotativo ABC,Normal,Expedicao
+2026-09-09,SKU-0024,D-01-03-B,240,240.0,0.0,0.0,186.06,0.0,B,0.02,4,OK,Cíclico,Normal,
+2026-11-28,SKU-0013,C-18-01-B,11,12.0,1.0,1.0,939.66,939.66,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Avaria,Recebimento
+2026-07-15,SKU-0057,A-01-01-A,277,243.0,-34.0,34.0,56.72,-1928.48,C,0.05,13,Fora_Tolerancia,Rotativo ABC,Normal,Recebimento
+2026-07-28,SKU-0040,A-07-04-B,20,20.0,0.0,0.0,129.86,0.0,B,0.02,0,OK,Geral,Normal,
+2026-09-30,SKU-0002,F-19-05-B,15,15.0,0.0,0.0,876.98,0.0,A,0.0,0,OK,Cíclico,Normal,
+2026-09-01,SKU-0010,D-05-04-B,14,14.0,0.0,0.0,851.45,0.0,A,0.0,0,OK,Cíclico,Bloqueado,
+2026-11-25,SKU-0007,F-16-01-B,133,117.0,-16.0,16.0,338.45,-5415.2,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-11-25,SKU-0030,D-11-05-B,95,95.0,0.0,0.0,102.61,0.0,B,0.02,1,OK,Rotativo ABC,Normal,
+2026-11-05,SKU-0015,C-09-03-A,148,148.0,0.0,0.0,1092.73,0.0,A,0.0,0,OK,Geral,Normal,
+2026-09-28,SKU-0029,E-08-01-A,177,174.0,-3.0,3.0,183.87,-551.61,B,0.02,3,OK,Amostragem,Normal,Expedicao
+2026-10-29,SKU-0007,B-10-01-A,41,42.0,1.0,1.0,338.45,338.45,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-08-22,SKU-0035,A-18-02-B,142,142.0,0.0,0.0,183.42,0.0,B,0.02,2,OK,Geral,Devolucao,
+2026-10-16,SKU-0021,F-11-01-B,191,191.0,0.0,0.0,175.22,0.0,B,0.02,3,OK,Amostragem,Normal,
+2026-12-07,SKU-0011,E-13-04-B,43,37.0,-6.0,6.0,572.08,-3432.48,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-10-11,SKU-0018,A-06-04-B,190,160.0,-30.0,30.0,75.99,-2279.7,B,0.02,3,Fora_Tolerancia,Amostragem,Normal,Enderecamento
+2026-08-31,SKU-0078,D-06-05-B,791,791.0,0.0,0.0,59.44,0.0,C,0.05,39,OK,Rotativo ABC,Normal,
+2026-08-02,SKU-0064,E-14-03-B,690,690.0,0.0,0.0,58.16,0.0,C,0.05,34,OK,Geral,Normal,
+2026-07-09,SKU-0022,B-09-02-B,33,34.0,1.0,1.0,61.75,61.75,B,0.02,0,Fora_Tolerancia,Amostragem,Normal,Enderecamento
+2026-11-01,SKU-0006,E-10-05-A,21,21.0,0.0,0.0,479.76,0.0,A,0.0,0,OK,Rotativo ABC,Devolucao,
+2026-12-11,SKU-0059,A-03-02-A,654,654.0,0.0,0.0,55.31,0.0,C,0.05,32,OK,Geral,Devolucao,
+2026-10-04,SKU-0007,C-14-03-B,58,58.0,0.0,0.0,338.45,0.0,A,0.0,0,OK,Geral,Normal,
+2026-09-27,SKU-0014,C-02-01-B,15,15.0,0.0,0.0,1102.25,0.0,A,0.0,0,OK,Rotativo ABC,Obsoleto,
+2026-10-30,SKU-0072,C-05-02-B,100,107.0,7.0,7.0,35.62,249.34,C,0.05,5,Fora_Tolerancia,Cíclico,Devolucao,Recebimento
+2026-10-12,SKU-0055,F-20-03-A,785,785.0,0.0,0.0,40.49,0.0,C,0.05,39,OK,Geral,Bloqueado,
+2026-09-19,SKU-0001,B-07-05-B,49,67.0,18.0,18.0,495.04,8910.72,A,0.0,0,Fora_Tolerancia,Cíclico,Normal,Transferencia
+2026-11-16,SKU-0076,C-19-02-B,122,122.0,0.0,0.0,10.34,0.0,C,0.05,6,OK,Geral,Avaria,
+2026-11-01,SKU-0020,D-08-02-B,283,291.0,8.0,8.0,230.72,1845.76,B,0.02,5,Fora_Tolerancia,Rotativo ABC,Normal,Expedicao
+2026-08-22,SKU-0016,B-12-03-A,119,140.0,21.0,21.0,990.88,20808.48,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Avaria,Expedicao
+2026-10-24,SKU-0007,A-10-05-A,31,18.0,-13.0,13.0,338.45,-4399.85,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-12-09,SKU-0006,E-03-02-A,73,71.0,-2.0,2.0,479.76,-959.52,A,0.0,0,Fora_Tolerancia,Cíclico,Normal,Recebimento
+2026-10-01,SKU-0003,F-13-03-B,71,68.0,-3.0,3.0,1026.36,-3079.08,A,0.0,0,Fora_Tolerancia,Cíclico,Normal,Bipagem
+2026-10-04,SKU-0011,D-20-05-B,39,,,,572.08,,A,0.0,0,Pendente_Revisao,Rotativo ABC,Normal,
+2026-11-06,SKU-0020,B-09-05-A,103,103.0,0.0,0.0,230.72,0.0,B,0.02,2,OK,Amostragem,Normal,
+2026-12-08,SKU-0038,D-16-03-B,125,125.0,0.0,0.0,167.97,0.0,B,0.02,2,OK,Rotativo ABC,Devolucao,
+2026-11-09,SKU-0019,A-08-02-B,242,245.0,3.0,3.0,90.71,272.13,B,0.02,4,OK,Rotativo ABC,Normal,Bipagem
+2026-10-19,SKU-0048,B-16-04-A,570,570.0,0.0,0.0,32.64,0.0,C,0.05,28,OK,Amostragem,Obsoleto,
+2026-09-10,SKU-0054,F-17-04-B,753,753.0,0.0,0.0,6.34,0.0,C,0.05,37,OK,Geral,Obsoleto,
+2026-08-22,SKU-0064,F-02-02-A,189,189.0,0.0,0.0,58.16,0.0,C,0.05,9,OK,Amostragem,Bloqueado,
+2026-09-06,SKU-0039,C-19-04-B,290,262.0,-28.0,28.0,77.8,-2178.4,B,0.02,5,Fora_Tolerancia,Rotativo ABC,Normal,Recebimento
+2026-12-19,SKU-0076,B-03-03-B,211,211.0,0.0,0.0,10.34,0.0,C,0.05,10,OK,Cíclico,Normal,
+2026-10-31,SKU-0049,E-20-01-A,709,709.0,0.0,0.0,36.72,0.0,C,0.05,35,OK,Geral,Avaria,
+2026-10-09,SKU-0010,C-04-05-A,107,122.0,15.0,15.0,851.45,12771.75,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Expedicao
+2026-08-10,SKU-0025,C-10-02-A,138,134.0,-4.0,4.0,60.96,-243.84,B,0.02,2,Fora_Tolerancia,Amostragem,Normal,Sem_Registro
+2026-11-22,SKU-0032,B-07-03-A,210,210.0,0.0,0.0,105.07,0.0,B,0.02,4,OK,Rotativo ABC,Avaria,
+2026-07-03,SKU-0046,D-03-05-A,733,861.0,128.0,128.0,39.71,5082.88,C,0.05,36,Fora_Tolerancia,Geral,Normal,Enderecamento
+2026-12-02,SKU-0026,A-14-04-A,105,122.0,17.0,17.0,90.55,1539.35,B,0.02,2,Fora_Tolerancia,Cíclico,Avaria,Transferencia
+2026-08-04,SKU-0006,F-11-01-A,47,46.0,-1.0,1.0,479.76,-479.76,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Bloqueado,Bipagem
+2026-07-09,SKU-0029,C-01-05-A,84,84.0,0.0,0.0,183.87,0.0,B,0.02,1,OK,Geral,Normal,
+2026-09-03,SKU-0008,B-09-05-B,29,27.0,-2.0,2.0,,,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-08-07,SKU-0022,F-11-01-A,26,31.0,5.0,5.0,61.75,308.75,B,0.02,0,Fora_Tolerancia,Cíclico,Bloqueado,Bipagem
+2026-12-22,SKU-0009,F-04-01-B,38,39.0,1.0,1.0,1105.4,1105.4,A,0.0,0,Fora_Tolerancia,Cíclico,Obsoleto,Expedicao
+2026-12-07,SKU-0055,A-18-04-A,275,257.0,-18.0,18.0,40.49,-728.82,C,0.05,13,Fora_Tolerancia,Amostragem,Devolucao,Expedicao
+2026-11-05,SKU-0005,B-05-04-A,135,138.0,3.0,3.0,753.17,2259.51,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-12-08,SKU-0003,B-16-04-B,146,156.0,10.0,10.0,1026.36,10263.6,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Bipagem
+2026-11-08,SKU-0019,F-15-03-B,180,180.0,0.0,0.0,90.71,0.0,B,0.02,3,OK,Geral,Normal,
+2026-09-19,SKU-0033,F-19-05-B,78,79.0,1.0,1.0,121.82,121.82,B,0.02,1,OK,Rotativo ABC,Normal,Transferencia
+2026-09-28,SKU-0027,F-13-04-B,215,184.0,-31.0,31.0,164.25,-5091.75,B,0.02,4,Fora_Tolerancia,Rotativo ABC,Avaria,Transferencia
+2026-11-08,SKU-0033,E-04-03-A,99,102.0,3.0,3.0,121.82,365.46,B,0.02,1,Fora_Tolerancia,Amostragem,Bloqueado,Enderecamento
+2026-09-22,SKU-0079,F-18-01-B,569,569.0,0.0,0.0,12.7,0.0,C,0.05,28,OK,Geral,Normal,
+2026-10-12,SKU-0056,E-16-04-A,722,722.0,0.0,0.0,14.74,0.0,C,0.05,36,OK,Rotativo ABC,Normal,
+2026-12-27,SKU-0007,B-08-02-A,51,50.0,-1.0,1.0,338.45,-338.45,A,0.0,0,Fora_Tolerancia,Geral,Bloqueado,Expedicao
+2026-09-22,SKU-0006,C-16-02-A,102,100.0,-2.0,2.0,479.76,-959.52,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Transferencia
+2026-12-17,SKU-0047,F-13-02-B,444,444.0,0.0,0.0,48.71,0.0,C,0.05,22,OK,Rotativo ABC,Avaria,
+2026-08-11,SKU-0005,B-05-01-A,53,45.0,-8.0,8.0,753.17,-6025.36,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Enderecamento
+2026-08-31,SKU-0006,D-19-05-A,122,122.0,0.0,0.0,479.76,0.0,A,0.0,0,OK,Amostragem,Bloqueado,
+2026-07-05,SKU-0015,D-08-02-B,128,126.0,-2.0,2.0,1092.73,-2185.46,A,0.0,0,Fora_Tolerancia,Rotativo ABC,Normal,Transferencia
+2026-12-10,SKU-0004,B-06-02-B,29,29.0,0.0,0.0,777.44,0.0,A,0.0,0,OK,Amostragem,Obsoleto,
+2026-12-19,SKU-0008,E-10-04-B,34,34.0,0.0,0.0,1102.35,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-08-14,SKU-0036,C-20-02-B,43,43.0,0.0,0.0,221.34,0.0,B,0.02,0,OK,Rotativo ABC,Normal,
+2026-12-19,SKU-0013,E-10-01-A,18,16.0,-2.0,2.0,939.66,-1879.32,A,0.0,0,Fora_Tolerancia,Cíclico,Normal,Expedicao
+2026-10-03,SKU-0024,A-19-02-A,65,63.0,-2.0,2.0,186.06,-372.12,B,0.02,1,Fora_Tolerancia,Rotativo ABC,Normal,Recebimento
+2026-11-21,SKU-0005,A-18-02-A,129,129.0,0.0,0.0,753.17,0.0,A,0.0,0,OK,Cíclico,Normal,
+2026-09-07,SKU-0014,F-20-04-B,100,100.0,0.0,0.0,1102.25,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-11-08,SKU-0015,B-14-05-B,30,30.0,0.0,0.0,1092.73,0.0,A,0.0,0,OK,Cíclico,Normal,
+2026-07-15,SKU-0006,F-18-02-B,85,85.0,0.0,0.0,479.76,0.0,A,0.0,0,OK,Rotativo ABC,Obsoleto,
+2026-12-05,SKU-0059,D-09-05-A,467,451.0,-16.0,16.0,55.31,-884.96,C,0.05,23,OK,Amostragem,Obsoleto,Expedicao
+2026-10-21,SKU-0025,C-08-01-A,105,105.0,0.0,0.0,60.96,0.0,B,0.02,2,OK,Rotativo ABC,Normal,
+2026-08-13,SKU-0074,E-17-02-A,70,72.0,2.0,2.0,43.27,86.54,C,0.05,3,OK,Amostragem,Avaria,Transferencia
+2026-11-12,SKU-0002,C-03-03-B,78,78.0,0.0,0.0,876.98,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
+2026-11-29,SKU-0079,F-03-01-A,772,756.0,-16.0,16.0,12.7,-203.2,C,0.05,38,OK,Geral,Normal,Transferencia
+2026-09-26,SKU-0038,E-14-05-A,103,103.0,0.0,0.0,167.97,0.0,B,0.02,2,OK,Rotativo ABC,Normal,
+2026-10-04,SKU-0038,E-01-05-A,69,58.0,-11.0,11.0,167.97,-1847.67,B,0.02,1,Fora_Tolerancia,Geral,Normal,Recebimento
+2026-10-31,SKU-0009,F-04-04-A,135,135.0,0.0,0.0,1105.4,0.0,A,0.0,0,OK,Rotativo ABC,Normal,
